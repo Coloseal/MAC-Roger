@@ -35,7 +35,7 @@ while the check ran; it does not stop the release.
 | `desktop/config.json` | The Roger server address the app connects to |
 | `desktop/package.json` | Build settings (Apple silicon, ad-hoc signature, where the update notice looks for new versions) |
 | `.github/workflows/build-mac.yml` | The build |
-| `.github/mac-smoke.js` | The start-up check the build runs on the finished app |
+| `tools/mac-smoke.js` | The start-up check the build runs on the finished app |
 | `MAC-RELEASE-NOTES.md` | The text used when the build has to create a release itself |
 
 The app code is the same as the Windows app's `desktop/` folder in the main repository, except `main.js` (the "new version" button opens this
